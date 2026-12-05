@@ -1,0 +1,8 @@
+Django >= 5.0
+djangorestframework
+django-cors-headers
+pillow
+gunicorn
+mysqlclient
+django-storages
+boto3
